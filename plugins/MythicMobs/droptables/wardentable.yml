@@ -1,0 +1,9 @@
+# Recompensas del Avatar del Eco.
+# Cada linea se evalua de forma independiente porque no se usa MinItems/MaxItems.
+warden_loot:
+  Drops:
+  - cmd{cmd="val give warden_core 1 <trigger.name>"} 1 1
+  - cmd{cmd="val give warden_core 1 <trigger.name>"} 1 0.50
+  - diamond 2to6 0.70
+  - LlaveWarden 1 0.25
+  - exp 200to400 1

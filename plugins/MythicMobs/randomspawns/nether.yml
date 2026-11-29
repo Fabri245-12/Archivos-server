@@ -1,0 +1,75 @@
+# MundoRPG_nether - fortalezas, bastiones, torres y campamentos de D&T.
+
+Infernal_Comunes:
+  Action: ADD
+  Types:
+  - EsqueletoCeniza 65
+  - ArqueroInfernal 35
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG_nether
+  Chance: 0.15
+  Priority: 1
+  Cooldown: 15
+  PositionType: LAND
+  Structures:
+  - 'minecraft:fortress'
+  - 'minecraft:bastion_remnant'
+  - 'nova_structures:nether_skeleton_tower_fort'
+  - 'nova_structures:nether_skeleton_tower_warped'
+  - 'nova_structures:nether_skeleton_tower_crimson'
+  - 'nova_structures:nether_skeleton_tower_soul'
+  - 'nova_structures:nether_skeleton_camp_fort'
+  - 'nova_structures:nether_skeleton_camp_warped'
+  - 'nova_structures:nether_skeleton_camp_crimson'
+  - 'nova_structures:nether_skeleton_camp_soul'
+  - 'nova_structures:piglin_camp'
+  - 'nova_structures:piglin_camp_collony'
+  - 'nova_structures:piglin_outstation'
+  - 'nova_structures:piglin_donjon'
+  - 'nova_structures:nether_port'
+  - 'nova_structures:nether_keep'
+  - 'nova_structures:hamlet'
+  - 'nova_structures:sealing_halls'
+
+Infernal_Elite:
+  Action: ADD
+  Type: CaballeroInfernal
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG_nether
+  Chance: 0.025
+  Priority: 10
+  Cooldown: 300
+  PositionType: LAND
+  Structures:
+  - 'minecraft:bastion_remnant'
+  - 'nova_structures:nether_skeleton_tower_fort'
+  - 'nova_structures:nether_skeleton_tower_warped'
+  - 'nova_structures:nether_skeleton_tower_crimson'
+  - 'nova_structures:nether_skeleton_tower_soul'
+  - 'nova_structures:nether_skeleton_camp_fort'
+  - 'nova_structures:nether_skeleton_camp_crimson'
+  - 'nova_structures:piglin_outstation'
+  - 'nova_structures:piglin_donjon'
+  - 'nova_structures:nether_port'
+  - 'nova_structures:nether_keep'
+  - 'nova_structures:sealing_halls'
+
+Infernal_Jefe:
+  Action: ADD
+  Type: MariscalInfernal
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG_nether
+  Chance: 0.0015
+  Priority: 20
+  Cooldown: 7200
+  PositionType: LAND
+  Structures:
+  - 'minecraft:bastion_remnant'
+  - 'nova_structures:nether_keep'
+  - 'nova_structures:piglin_donjon'
+  - 'nova_structures:sealing_halls'
+  - 'nova_structures:nether_skeleton_tower_fort'
+  - 'nova_structures:nether_skeleton_tower_crimson'

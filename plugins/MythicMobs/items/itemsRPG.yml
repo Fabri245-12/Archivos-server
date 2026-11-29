@@ -1,0 +1,12 @@
+# Objetos especiales de MundoRPG
+# Llave de MythicMobs (no es un ID del registro de objetos /val items).
+LlaveWarden:
+  Id: ECHO_SHARD
+  Display: '&5&lLlave del Eco'
+  Lore:
+  - '&7Una llave antigua cargada de energia sculk.'
+  - '&8Recompensa rara del Avatar del Eco.'
+  Enchantments:
+  - DURABILITY:1
+  Hide:
+  - ENCHANTS

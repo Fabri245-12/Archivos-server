@@ -1,0 +1,155 @@
+# MundoRPG - ruinas antiguas, cementerios, mazmorras y trial dungeons.
+# Los mobs de ruinas antiguas se separan de los saqueadores de mazmorras de superficie.
+
+RuinasAntiguas_Comunes:
+  Action: ADD
+  Type: Esqueleto_Saqueador
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.14
+  Priority: 1
+  Cooldown: 15
+  PositionType: LAND
+  Structures:
+  - 'minecraft:desert_pyramid'
+  - 'minecraft:jungle_pyramid'
+  - 'minecraft:trail_ruins'
+  - 'nova_structures:wild_ruin'
+  - 'nova_structures:desert_ruins'
+  - 'nova_structures:jungle_ruins'
+  - 'nova_structures:ruin_town'
+  - 'nova_structures:remnant_big_remnant'
+  - 'nova_structures:remnant_big_remnant_2'
+  - 'nova_structures:remnant_big_remnant_3'
+  - 'nova_structures:remnant_medium_remnant'
+  - 'nova_structures:remnant_medium_remnant_2'
+  - 'nova_structures:remnant_desert_remnant'
+  - 'nova_structures:remnant_graveyard'
+  - 'nova_structures:remnant_birch_graveyard'
+  - 'nova_structures:remnant_bridge_remnant'
+  - 'nova_structures:remnant_ruin_farmer'
+  - 'nova_structures:remnant_ruin_smith'
+  - 'nova_structures:remnant_school_remnant'
+  - 'nova_structures:remnant_creeper_homestead'
+
+RuinasAntiguas_Elite:
+  Action: ADD
+  Type: Guardian_Ruinas
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.025
+  Priority: 10
+  Cooldown: 300
+  PositionType: LAND
+  Structures:
+  - 'minecraft:desert_pyramid'
+  - 'minecraft:jungle_pyramid'
+  - 'minecraft:trail_ruins'
+  - 'nova_structures:wild_ruin'
+  - 'nova_structures:desert_ruins'
+  - 'nova_structures:jungle_ruins'
+  - 'nova_structures:ruin_town'
+  - 'nova_structures:remnant_big_remnant'
+  - 'nova_structures:remnant_big_remnant_2'
+  - 'nova_structures:remnant_big_remnant_3'
+  - 'nova_structures:remnant_graveyard'
+  - 'nova_structures:remnant_birch_graveyard'
+  - 'nova_structures:remnant_creeper_homestead'
+
+RuinasAntiguas_Jefe:
+  Action: ADD
+  Type: Caballero_Sepultado
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.001
+  Priority: 20
+  Cooldown: 10800
+  PositionType: LAND
+  Structures:
+  - 'minecraft:desert_pyramid'
+  - 'minecraft:jungle_pyramid'
+  - 'nova_structures:desert_ruins'
+  - 'nova_structures:jungle_ruins'
+  - 'nova_structures:ruin_town'
+  - 'nova_structures:remnant_big_remnant'
+  - 'nova_structures:remnant_big_remnant_2'
+  - 'nova_structures:remnant_big_remnant_3'
+
+RuinasSuperficie_Comunes:
+  Action: ADD
+  Types:
+  - SaqueadorRuinas 70
+  - ArqueroRuinas 30
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.15
+  Priority: 1
+  Cooldown: 15
+  PositionType: LAND
+  Structures:
+  - 'nova_structures:surface_dungeon_default'
+  - 'nova_structures:surface_dungeon_desert'
+  - 'nova_structures:surface_dungeon_snowy'
+  - 'nova_structures:surface_dungeon_swamp'
+  - 'nova_structures:surface_trial_dungeon_default'
+  - 'nova_structures:surface_trial_dungeon_desert'
+  - 'nova_structures:surface_trial_dungeon_snowy'
+  - 'nova_structures:surface_trial_dungeon_swamp'
+  - 'nova_structures:shrine_combat_tier_1'
+  - 'nova_structures:shrine_combat_tier_2'
+  - 'nova_structures:shrine_combat_tier_3'
+  - 'nova_structures:shrine_biome_tier_1'
+  - 'nova_structures:shrine_biome_tier_2'
+  - 'nova_structures:shrine_biome_tier_3'
+  - 'nova_structures:shrine_biome_tier_4'
+  - 'nova_structures:shrine_biome_tier_5'
+  - 'terralith:rubble_forest'
+  - 'terralith:rubble_taiga'
+  - 'terralith:rubble_jungle'
+  - 'terralith:rubble_mesa'
+  - 'terralith:rubble_mountain'
+  - 'terralith:rubble_desert'
+
+RuinasSuperficie_Elite:
+  Action: ADD
+  Type: CapatazRuinas
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.025
+  Priority: 10
+  Cooldown: 300
+  PositionType: LAND
+  Structures:
+  - 'nova_structures:surface_dungeon_default'
+  - 'nova_structures:surface_dungeon_desert'
+  - 'nova_structures:surface_dungeon_snowy'
+  - 'nova_structures:surface_dungeon_swamp'
+  - 'nova_structures:surface_trial_dungeon_default'
+  - 'nova_structures:surface_trial_dungeon_desert'
+  - 'nova_structures:surface_trial_dungeon_snowy'
+  - 'nova_structures:surface_trial_dungeon_swamp'
+  - 'nova_structures:shrine_combat_tier_2'
+  - 'nova_structures:shrine_combat_tier_3'
+  - 'terralith:rubble_desert'
+
+RuinasSuperficie_Jefe:
+  Action: ADD
+  Type: GuardianCripta
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.0015
+  Priority: 20
+  Cooldown: 7200
+  PositionType: LAND
+  Structures:
+  - 'nova_structures:surface_trial_dungeon_default'
+  - 'nova_structures:surface_trial_dungeon_desert'
+  - 'nova_structures:surface_trial_dungeon_snowy'
+  - 'nova_structures:surface_trial_dungeon_swamp'
+  - 'nova_structures:shrine_combat_tier_3'

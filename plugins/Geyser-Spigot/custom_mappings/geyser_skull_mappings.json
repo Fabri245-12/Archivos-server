@@ -1,0 +1,10 @@
+{
+  "format_version": "1.0",
+  "skulls": [
+    {
+      "name": "gravesx_tombstone",
+      "type": "player",
+      "texture": "textures/blocks/skull_grave"
+    }
+  ]
+}

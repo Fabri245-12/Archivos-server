@@ -1,0 +1,21 @@
+Configuration:
+  Spawners:
+    DisableCommandSaving: false
+  RandomSpawning:
+    DisableVanillaSpawns: false
+    GenerateSpawnPoints: true
+    SpawnRadiusPerPlayer: 64
+    SpawnRadiusPerPlayerMin: 12
+    SpawnRadiusPerPlayerY: 16
+    PlayerClusterDistance: 24.0
+    LimitMultiplier: 1.2
+    LocalGroupMultiplier: 1.33
+    IgnoreVanillaMobs: true
+    IgnoreUnnaturalMobs: false
+    SpawningLimit: -1
+    LocalSpawningLimit: 8
+    ReplaceObeysCap: false
+    SharedCooldown: false
+    MaxGenerationAttempts: 10
+    Generator: LEGACY
+    MaxGenerationTime: 5

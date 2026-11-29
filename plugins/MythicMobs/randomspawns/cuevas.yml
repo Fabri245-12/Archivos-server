@@ -1,0 +1,96 @@
+# MundoRPG - cavernas, criptas, complejos subterráneos y santuarios de combate.
+# Los IDs nova_structures pertenecen a Dungeons and Taverns 6.2.0.
+
+Eco_Comunes:
+  Action: ADD
+  Types:
+  - SombraDelEco 60
+  - AcechadorGeoda 40
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.15
+  Priority: 1
+  Cooldown: 15
+  PositionType: LAND
+  Structures:
+  - 'minecraft:mineshaft'
+  - 'minecraft:mineshaft_mesa'
+  - 'minecraft:stronghold'
+  - 'nova_structures:undead_crypt'
+  - 'nova_structures:creeping_crypt'
+  - 'nova_structures:catacomb'
+  - 'nova_structures:small_undead_crypt'
+  - 'nova_structures:small_creeping_crypt'
+  - 'nova_structures:cave_chamber'
+  - 'nova_structures:cave_chamber_archeology_ruins'
+  - 'nova_structures:cave_chamber_colony'
+  - 'nova_structures:cave_chamber_dungeon_colony'
+  - 'nova_structures:cave_hut'
+  - 'nova_structures:deepslate_camp'
+  - 'nova_structures:underground_house'
+  - 'nova_structures:trial_dungeon'
+  - 'nova_structures:bunker'
+  - 'terralith:underground/frosted_dungeon'
+  - 'terralith:underground/mining_outpost'
+  - 'terralith:underground/old_refinery'
+  - 'terralith:underground/sunken_tower'
+  - 'terralith:underground/oak_cabin'
+  - 'terralith:underground/giant_bee_hive'
+
+Eco_Elite:
+  Action: ADD
+  Type: CentinelaDelEco
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.025
+  Priority: 10
+  Cooldown: 300
+  PositionType: LAND
+  Structures:
+  - 'nova_structures:catacomb'
+  - 'nova_structures:undead_crypt'
+  - 'nova_structures:creeping_crypt'
+  - 'nova_structures:cave_chamber_dungeon_colony'
+  - 'nova_structures:trial_dungeon'
+  - 'nova_structures:bunker'
+  - 'nova_structures:shrine_combat_tier_4'
+  - 'nova_structures:shrine_combat_tier_5'
+  - 'nova_structures:remnant_lone_shrine_sentinel'
+  - 'nova_structures:remnant_shrine_sentinel_mass_grave'
+  - 'terralith:underground/frosted_dungeon'
+  - 'terralith:underground/old_refinery'
+
+Eco_Jefe:
+  Action: ADD
+  Type: CustodioDelEco
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.0015
+  Priority: 20
+  Cooldown: 7200
+  PositionType: LAND
+  Structures:
+  - 'nova_structures:catacomb'
+  - 'nova_structures:undead_crypt'
+  - 'nova_structures:creeping_crypt'
+  - 'nova_structures:trial_dungeon'
+  - 'nova_structures:remnant_shrine_sentinel_mass_grave'
+  - 'terralith:underground/frosted_dungeon'
+  - 'terralith:underground/old_refinery'
+
+AvatarDelEcoSpawn:
+  Action: ADD
+  Type: AvatarDelEco
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.0005
+  Priority: 30
+  Cooldown: 21600
+  PositionType: LAND
+  Structures:
+  - 'minecraft:ancient_city'
+  - 'nova_structures:shrine_combat_tier_6'

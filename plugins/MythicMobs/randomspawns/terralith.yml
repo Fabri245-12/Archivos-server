@@ -1,0 +1,65 @@
+# Terralith - torres de magos, complejos, Spire y estructuras mágicas.
+# Mage Tower variants and underground structure IDs are Terralith structures.
+
+MagosTerralith_Comunes:
+  Action: ADD
+  Type: AcolitoTerralith
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.14
+  Priority: 1
+  Cooldown: 15
+  PositionType: LAND
+  Structures:
+  - 'terralith:mage_tower'
+  - 'terralith:mage_complex'
+  - 'terralith:mage_tower_summer'
+  - 'terralith:mage_tower_autumn'
+  - 'terralith:mage_tower_winter'
+  - 'terralith:mage_tower_spring'
+  - 'terralith:spire'
+  - 'terralith:witch_hut'
+  - 'nova_structures:witch_villa'
+  - 'nova_structures:mangrove_witch_hut'
+  - 'nova_structures:dappled_witch_hut'
+  - 'nova_structures:shrine_tower'
+  - 'nova_structures:remnant_shrine_research_station'
+
+MagosTerralith_Elite:
+  Action: ADD
+  Type: GuardaRunasTerralith
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.025
+  Priority: 10
+  Cooldown: 300
+  PositionType: LAND
+  Structures:
+  - 'terralith:mage_tower'
+  - 'terralith:mage_complex'
+  - 'terralith:mage_tower_summer'
+  - 'terralith:mage_tower_autumn'
+  - 'terralith:mage_tower_winter'
+  - 'terralith:mage_tower_spring'
+  - 'terralith:spire'
+  - 'nova_structures:shrine_tower'
+  - 'nova_structures:remnant_lone_shrine_sentinel'
+
+MagosTerralith_Jefe:
+  Action: ADD
+  Type: ArchimagoTerralith
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG
+  Chance: 0.0015
+  Priority: 20
+  Cooldown: 7200
+  PositionType: LAND
+  Structures:
+  - 'terralith:mage_complex'
+  - 'terralith:mage_tower'
+  - 'terralith:spire'
+  - 'nova_structures:shrine_tower'
+  - 'nova_structures:remnant_shrine_research_station'

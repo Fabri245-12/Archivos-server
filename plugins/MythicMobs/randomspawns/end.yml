@@ -1,0 +1,50 @@
+# MundoRPG_the_end - ciudades, castillos, faros y naves del End.
+
+Vacio_Comunes:
+  Action: ADD
+  Types:
+  - AcechadorDelVacio 65
+  - CazadorChorus 35
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG_the_end
+  Chance: 0.15
+  Priority: 1
+  Cooldown: 15
+  PositionType: LAND
+  Structures:
+  - 'minecraft:end_city'
+  - 'nova_structures:end_castle'
+  - 'nova_structures:end_lighthouse'
+  - 'nova_structures:end_ship'
+
+Vacio_Elite:
+  Action: ADD
+  Type: CentinelaDelVacio
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG_the_end
+  Chance: 0.025
+  Priority: 10
+  Cooldown: 300
+  PositionType: LAND
+  Structures:
+  - 'minecraft:end_city'
+  - 'nova_structures:end_castle'
+  - 'nova_structures:end_lighthouse'
+  - 'nova_structures:end_ship'
+
+Vacio_Jefe:
+  Action: ADD
+  Type: HeraldoDelVacio
+  Level: 1
+  UseWorldScaling: false
+  Worlds: MundoRPG_the_end
+  Chance: 0.0015
+  Priority: 20
+  Cooldown: 7200
+  PositionType: LAND
+  Structures:
+  - 'minecraft:end_city'
+  - 'nova_structures:end_castle'
+  - 'nova_structures:end_lighthouse'

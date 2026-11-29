@@ -1,0 +1,383 @@
+# CustomMobs.yml
+# Archivo unificado de mobs MythicMobs.
+# Cada mob tiene una unica definicion con Type, estadisticas y Drops.
+# Mantiene los nombres internos usados por RandomSpawns y las tablas de equipo.
+
+BandidoExplorador:
+  Type: PILLAGER
+  Display: '&7Explorador Bandido'
+  Health: 28
+  Damage: 3.5
+  Drops:
+  - arrow 1-4 0.40
+  - emerald 1 0.04
+  - crossbow 1 0.01
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.015
+
+BandidoBruto:
+  Type: VINDICATOR
+  Display: '&7Bruto Bandido'
+  Health: 50
+  Damage: 5
+  Armor: 2
+  Drops:
+  - iron_nugget 1-3 0.60
+  - emerald 1 0.08
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.035
+
+CapitanBandido:
+  Type: PILLAGER
+  Display: '&6Capitán Bandido'
+  Health: 62
+  Damage: 5
+  Armor: 1
+  Equipment:
+  - Elite_Asentamientos_Loadout
+  Drops:
+  - emerald 1-2 0.35
+  - iron_ingot 1-2 0.45
+  - diamond 1 0.025
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.12
+
+SenorDeLosBandidos:
+  Type: VINDICATOR
+  Display: '&4&lSeñor de los Bandidos'
+  Health: 145
+  Damage: 5
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&4&lSeñor de los Bandidos'
+    Range: 40
+    Color: RED
+  Skills:
+  - skill{s=Bandidos_Carga} @self ~onTimer:240
+  Drops:
+  - emerald 3-5 1
+  - iron_ingot 2-4 1
+  - diamond 1 0.12
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 1
+  - cmd{cmd="val give trinket_kratos 1 <trigger.name>"} 1 0.025
+  - cmd{cmd="val give trinket_fury 1 <trigger.name>"} 1 0.008
+SombraDelEco:
+  Type: CAVE_SPIDER
+  Display: '&8Sombra del Eco'
+  Health: 28
+  Damage: 3.5
+  Drops:
+  - string 1-3 1
+  - spider_eye 1 0.15
+  - sculk 1 0.10
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.015
+
+AcechadorGeoda:
+  Type: SILVERFISH
+  Display: '&dAcechador de Geoda'
+  Health: 22
+  Damage: 2.5
+  Drops:
+  - amethyst_shard 1-2 0.25
+  - quartz 1-2 0.12
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.04
+
+CentinelaDelEco:
+  Type: STRAY
+  Display: '&5Centinela del Eco'
+  Health: 56
+  Damage: 4.8
+  Armor: 1
+  Equipment:
+  - Elite_Cavernas_Loadout
+  Drops:
+  - bone 1-3 1
+  - sculk 1-3 0.55
+  - echo_shard 1 0.05
+  - cmd{cmd="val give warden_core 1 <trigger.name>"} 1 0.08
+
+CustodioDelEco:
+  Type: STRAY
+  Display: '&5&lCustodio del Eco'
+  Health: 160
+  Damage: 5
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&5&lCustodio del Eco'
+    Range: 40
+    Color: PURPLE
+  Skills:
+  - skill{s=Eco_Onda} @self ~onTimer:240
+  Drops:
+  - echo_shard 1-2 1
+  - sculk 3-6 1
+  - diamond 1-2 0.25
+  - netherite_scrap 1 0.06
+  - cmd{cmd="val give warden_core 1 <trigger.name>"} 1 0.65
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.20
+  - cmd{cmd="val give trinket_purity 1 <trigger.name>"} 1 0.05
+  - cmd{cmd="val give trinket_transfusion 1 <trigger.name>"} 1 0.03
+AcechadorDelVacio:
+  Type: ENDERMAN
+  Display: '&5Acechador del Vacío'
+  Health: 42
+  Damage: 5
+  Armor: 2
+  Drops:
+  - ender_pearl 1-2 0.45
+  - chorus_fruit 1-2 0.30
+  - cmd{cmd="val give dragon_scale 1 <trigger.name>"} 1 0.015
+
+CazadorChorus:
+  Type: SHULKER
+  Display: '&dCazador Chorus'
+  Health: 45
+  Damage: 4
+  Armor: 3
+  Drops:
+  - chorus_fruit 1-3 0.45
+  - shulker_shell 1 0.10
+  - cmd{cmd="val give dragon_scale 1 <trigger.name>"} 1 0.025
+
+CentinelaDelVacio:
+  Type: VINDICATOR
+  Display: '&5Centinela del Vacío'
+  Health: 75
+  Damage: 6
+  Armor: 2
+  Equipment:
+  - Elite_End_Loadout
+  Drops:
+  - ender_pearl 2-4 0.65
+  - shulker_shell 1 0.12
+  - cmd{cmd="val give dragon_scale 1 <trigger.name>"} 1 0.12
+
+HeraldoDelVacio:
+  Type: VINDICATOR
+  Display: '&5&lHeraldo del Vacío'
+  Health: 180
+  Damage: 6
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&5&lHeraldo del Vacío'
+    Range: 40
+    Color: PURPLE
+  Skills:
+  - skill{s=Vacio_Onda} @self ~onTimer:240
+  Drops:
+  - ender_pearl 4-8 1
+  - shulker_shell 1-2 0.70
+  - dragon_breath 1 0.12
+  - cmd{cmd="val give dragon_scale 1 <trigger.name>"} 2 1
+  - cmd{cmd="val give trinket_gungnirs_might 1 <trigger.name>"} 1 0.025
+  - cmd{cmd="val give trinket_deathbringer 1 <trigger.name>"} 1 0.012
+  - cmd{cmd="val give trinket_hermes 1 <trigger.name>"} 1 0.008
+AvatarDelEco:
+  Type: WARDEN
+  Display: '&5&lAvatar del Eco'
+  Health: 500
+  Damage: 14
+  Armor: 8
+  Options:
+    MovementSpeed: 0.25
+    FollowRange: 32
+    KnockbackResistance: 0.85
+    PreventOtherDrops: true
+    PreventRandomEquipment: true
+    Despawn: true
+  BossBar:
+    Enabled: true
+    Title: '&5&lAvatar del Eco'
+    Range: 40
+    Color: PURPLE
+  Skills:
+  - skill{s=PulsoDelEco} @self ~onTimer:240
+  Drops:
+  - warden_loot
+  - cmd{cmd="val give trinket_juggernaut 1 <trigger.name>"} 1 0.005
+  - cmd{cmd="val give trinket_divine_necklace 1 <trigger.name>"} 1 0.015
+  - cmd{cmd="val give trinket_primordial_ring 1 <trigger.name>"} 1 0.005
+EsqueletoCeniza:
+  Type: WITHER_SKELETON
+  Display: '&8Esqueleto de Ceniza'
+  Health: 32
+  Damage: 5
+  Armor: 2
+  Drops:
+  - coal 1-3 0.50
+  - bone 1-2 0.60
+  - gold_nugget 1-2 0.25
+  - netherite_scrap 1 0.005
+
+ArqueroInfernal:
+  Type: BLAZE
+  Display: '&cArquero Infernal'
+  Health: 36
+  Damage: 4.5
+  Armor: 1
+  Drops:
+  - blaze_rod 1 0.15
+  - blaze_powder 1-2 0.30
+  - magma_cream 1 0.12
+  - netherite_scrap 1 0.01
+
+CaballeroInfernal:
+  Type: PIGLIN_BRUTE
+  Display: '&4Caballero Infernal'
+  Health: 76
+  Damage: 6
+  Armor: 2
+  Equipment:
+  - Elite_Nether_Loadout
+  Drops:
+  - gold_ingot 1-2 0.50
+  - blaze_powder 1-3 0.45
+  - magma_cream 1 0.20
+  - netherite_scrap 1 0.04
+
+MariscalInfernal:
+  Type: PIGLIN_BRUTE
+  Display: '&4&lMariscal Infernal'
+  Health: 165
+  Damage: 6
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&4&lMariscal Infernal'
+    Range: 40
+    Color: RED
+  Skills:
+  - skill{s=Infernal_Corte} @self ~onTimer:240
+  Drops:
+  - blaze_rod 2-4 1
+  - gold_ingot 2-4 1
+  - netherite_scrap 1 0.15
+  - cmd{cmd="val give trinket_narya 1 <trigger.name>"} 1 0.04
+  - cmd{cmd="val give trinket_erinle 1 <trigger.name>"} 1 0.015
+  - cmd{cmd="val give trinket_titans_glove 1 <trigger.name>"} 1 0.02
+Esqueleto_Saqueador:
+  Type: SKELETON
+  Display: '&7Esqueleto Saqueador'
+  Health: 45
+  Damage: 8
+  Armor: 2
+
+Guardian_Ruinas:
+  Type: ZOMBIE
+  Display: '&2Guardián de Ruinas'
+  Health: 150
+  Damage: 13
+  Armor: 10
+
+Caballero_Sepultado:
+  Type: WITHER_SKELETON
+  Display: '&8&lCaballero Sepultado'
+  Health: 500
+  Damage: 19
+  Armor: 16
+  Drops:
+  - cmd{cmd="val give trinket_paladins_bane 1 <trigger.name>"} 1 0.015
+SaqueadorRuinas:
+  Type: HUSK
+  Display: '&7Saqueador de Ruinas'
+  Health: 30
+  Damage: 4
+  Armor: 1
+  Drops:
+  - rotten_flesh 1-3 1
+  - iron_nugget 1-2 0.25
+  - amethyst_shard 1 0.025
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.015
+
+ArqueroRuinas:
+  Type: STRAY
+  Display: '&7Arquero de Ruinas'
+  Health: 26
+  Damage: 3.5
+  Drops:
+  - bone 1-3 1
+  - arrow 1-3 0.35
+  - amethyst_shard 1 0.03
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.02
+
+CapatazRuinas:
+  Type: VINDICATOR
+  Display: '&6Capataz de Ruinas'
+  Health: 58
+  Damage: 5.5
+  Armor: 1
+  Equipment:
+  - Elite_Ruinas_Loadout
+  Drops:
+  - iron_ingot 1-2 0.85
+  - amethyst_shard 1-2 0.20
+  - emerald 1 0.06
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.10
+
+GuardianCripta:
+  Type: VINDICATOR
+  Display: '&5&lGuardián de la Cripta'
+  Health: 140
+  Damage: 4.5
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&5&lGuardián de la Cripta'
+    Range: 40
+    Color: PURPLE
+  Skills:
+  - skill{s=Cripta_GolpeDeTumba} @self ~onTimer:240
+  Drops:
+  - amethyst_shard 3-5 1
+  - iron_ingot 2-4 1
+  - emerald 1-2 0.30
+  - diamond 1 0.06
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 2 1
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.08
+  - cmd{cmd="val give trinket_rebirth 1 <trigger.name>"} 1 0.025
+  - cmd{cmd="val give trinket_ring_of_magnus 1 <trigger.name>"} 1 0.03
+  - cmd{cmd="val give trinket_athena 1 <trigger.name>"} 1 0.02
+AcolitoTerralith:
+  Type: WITCH
+  Display: '&dAcolito Terralith'
+  Health: 36
+  Damage: 4
+  Armor: 1
+  Drops:
+  - glowstone_dust 1-2 0.45
+  - redstone 1-2 0.35
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.025
+
+GuardaRunasTerralith:
+  Type: VINDICATOR
+  Display: '&5Guarda Runas Terralith'
+  Health: 60
+  Damage: 5
+  Armor: 1
+  Equipment:
+  - Elite_Terralith_Loadout
+  Drops:
+  - glowstone_dust 1-2 0.50
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.08
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.06
+
+ArchimagoTerralith:
+  Type: WITCH
+  Display: '&5&lArchimago Terralith'
+  Health: 150
+  Damage: 4.5
+  Armor: 3
+  BossBar:
+    Enabled: true
+    Title: '&5&lArchimago Terralith'
+    Range: 40
+    Color: PURPLE
+  Skills:
+  - skill{s=Terralith_Runa} @self ~onTimer:240
+  Drops:
+  - amethyst_shard 2-4 1
+  - emerald 2-4 0.65
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 1
+  - cmd{cmd="val give emerald_heart 1 <trigger.name>"} 1 0.35
+  - cmd{cmd="val give amethyst_fragment 1 <trigger.name>"} 1 0.30
+  - cmd{cmd="val give trinket_artemis 1 <trigger.name>"} 1 0.025

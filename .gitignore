@@ -1,0 +1,41 @@
+# Minecraft world data
+MundoRPG/
+world/
+world_nether/
+world_the_end/
+**/*.mca
+
+# Runtime databases and generated state
+**/*.db
+**/*.mv.db
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite*
+**/cache/
+**/backups/
+**/lib/
+**/libs/
+logs/
+crash-reports/
+
+# Downloaded binaries and private keys
+*.log
+*.lock
+*.jar
+*.zip
+*.pem
+*.key
+
+# Local server settings may contain generated secrets
+/TODO_SIN_CONFIG-PLUGINS/server.properties
+/TODO_SIN_CONFIG-PLUGINS/ops.json
+/TODO_SIN_CONFIG-PLUGINS/whitelist.json
+/TODO_SIN_CONFIG-PLUGINS/banned-ips.json
+/TODO_SIN_CONFIG-PLUGINS/banned-players.json
+/plugins/ValhallaMMO/parties.json
+/plugins/ValhallaMMO/parties.yml
+/plugins/ValhallaMMO/leaderboards.yml
+/plugins/ValhallaMMO/resourcepack/
+.env
+.env.*
+!.env.example

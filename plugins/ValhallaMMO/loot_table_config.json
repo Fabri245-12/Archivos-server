@@ -1,0 +1,545 @@
+{
+  "blockLootTables": {
+    "SAND": "digging",
+    "DIRT_PATH": "digging",
+    "MANGROVE_LEAVES": "woodcutting",
+    "DIRT": "digging",
+    "JUNGLE_LEAVES": "woodcutting",
+    "FLOWERING_AZALEA_LEAVES": "woodcutting",
+    "MYCELIUM": "digging",
+    "RED_SAND": "digging",
+    "DARK_OAK_LEAVES": "woodcutting",
+    "GRAVEL": "digging",
+    "OAK_LEAVES": "woodcutting",
+    "PODZOL": "digging",
+    "SPRUCE_LEAVES": "woodcutting",
+    "COARSE_DIRT": "digging",
+    "ACACIA_LEAVES": "woodcutting",
+    "GRASS_BLOCK": "digging",
+    "BIRCH_LEAVES": "woodcutting",
+    "AZALEA_LEAVES": "woodcutting",
+    "MUD": "digging"
+  },
+  "entityLootTables": {},
+  "lootTableAdditions": [
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/bastion_treasure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/village/village_weaponsmith"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/badland_miner_outpost_towers"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/stray_fort_tresure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/ruined_portal"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/lone_citadel/c_forge_chest"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/badland_miner_outpost"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/stronghold_corridor"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/lone_citadel/c_library"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/creeping_crypt/crypt_grave"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/shrine/combat_treasure_4"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/simple_dungeon"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/shrine/combat_treasure_5"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/stray_fort/stray_fort_generic"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/cave_chambers/cave_chamber_grave"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/lone_citadel/c_supply"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/nether_bridge"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/stray_fort_loot_generic"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/witch_huts/dappled_witch_hut_chest"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/catacomb/catacomb_generic"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "archaeology/ocean_ruin_cold"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/igloo_chest"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/skeleton_camp/camp_stray"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/cave_chambers/iron_miner"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/village/village_armorer"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/shrine/shrine_lesser_treasure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/buried_treasure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/abandoned_mineshaft"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/ancient_city"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/sealing_halls/chest_generic"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/cave_chambers/cave_chamber_tree"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/shipwreck_treasure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/village/village_toolsmith"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/jungle_temple"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/badland_miner_outpost_forge"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/desert_pyramid"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/nether_tower/nether_tower_lesser"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/ruin_loot_master"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/creeping_crypt/crypt_hallway"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "archaeology/desert_pyramid"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/end_castle/supply"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/end_castle/lesser_loot"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/nether_port/nether_port_supplies"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/illager_barracks/generic"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "archaeology/trail_ruins_rare"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/pillager_outpost"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/stronghold_library"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/illager_hideout_random"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/witch_villa/general_storage"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/underwater_ruin_big"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "archaeology/ocean_ruin_warm"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/illager_barracks/tower_top"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/cave_chambers/cave_chamber_camp"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/desert_ruins/desert_ruin_main_temple"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/illager_camp"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/witch_huts/mangrove_witch_hut_chest"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/piglin_outstation/outstation_treasure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/shrine/tier_6/supply_barrel"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/woodland_mansion"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/skeleton_camp/camp_parched"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/nether_port/nether_port_chest"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/cave_chambers/copper_minner"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/witch_villa/library"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/catacomb/catacomb_grave"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/skeleton_camp/camp_bogged"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/end_lighthouse/supply_lighthouse"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/firewatch_tower"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/piglin_camp/piglin_camp_supply"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/end_city_treasure"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/surface_dungeon/barrel_loot"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/nether_tower/nether_tower_supply"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "minecraft",
+        "key": "chests/spawn_bonus_chest"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/piglin_outstation/outstation_generic"
+      },
+      "trinkets"
+    ],
+    [
+      {
+        "namespace": "nova_structures",
+        "key": "chests/desert_ruins/desert_ruin_house"
+      },
+      "trinkets"
+    ]
+  ],
+  "fishingLootTableTreasure": "fishing"
+}

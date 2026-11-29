@@ -1,0 +1,40 @@
+# Habilidades reutilizables. Todas usan mecánicas básicas de MythicMobs.
+# Daño expresado en puntos de vida (2 = 1 corazón).
+
+Cripta_GolpeDeTumba:
+  Skills:
+  - effect:sound{s=entity.ravager.roar;v=1.0;p=0.75} @PlayersInRadius{r=7}
+  - damage{amount=6} @PlayersInRadius{r=4}
+  - potion{type=SLOW;duration=50;level=0} @PlayersInRadius{r=4}
+
+Eco_Onda:
+  Skills:
+  - effect:sound{s=entity.warden.sonic_boom;v=0.8;p=0.8} @PlayersInRadius{r=8}
+  - damage{amount=7} @PlayersInRadius{r=6}
+  - potion{type=WEAKNESS;duration=80;level=0} @PlayersInRadius{r=6}
+
+Bandidos_Carga:
+  Skills:
+  - effect:sound{s=entity.ravager.roar;v=1.0;p=1.1} @PlayersInRadius{r=8}
+  - damage{amount=5} @PlayersInRadius{r=3}
+  - potion{type=SLOW;duration=35;level=0} @PlayersInRadius{r=3}
+
+Infernal_Corte:
+  Skills:
+  - effect:sound{s=entity.blaze.shoot;v=1.0;p=0.8} @PlayersInRadius{r=7}
+  - damage{amount=6} @PlayersInRadius{r=4}
+  - ignite{ticks=40} @PlayersInRadius{r=4}
+
+Vacio_Onda:
+  Skills:
+  - effect:sound{s=entity.enderman.scream;v=0.8;p=0.7} @PlayersInRadius{r=8}
+  - damage{amount=7} @PlayersInRadius{r=5}
+  - potion{type=WEAKNESS;duration=80;level=0} @PlayersInRadius{r=5}
+
+
+# Ataque arcano del jefe de las torres de Terralith.
+Terralith_Runa:
+  Skills:
+  - effect:sound{s=entity.evoker.cast_spell;v=1.0;p=0.8} @PlayersInRadius{r=9}
+  - damage{amount=6} @PlayersInRadius{r=4}
+  - potion{type=SLOW;duration=60;level=0} @PlayersInRadius{r=4}

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "casco_de_amatista",
+    "ingredients": {
+      "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGph\ndmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAk\nU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2\nYWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09\ndAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9u\ndXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcu\nSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAA\neHAAABOfdAAYbWluZWNyYWZ0OmFtZXRoeXN0X3NoYXJkc3EAfgAQAAAAAXNyABdqYXZhLnV0aWwu\nTGlua2VkSGFzaE1hcDTATlwQbMD7AgABWgALYWNjZXNzT3JkZXJ4cgARamF2YS51dGlsLkhhc2hN\nYXAFB9rBwxZg0QMAAkYACmxvYWRGYWN0b3JJAAl0aHJlc2hvbGR4cD9AAAAAAAAMdwgAAAAQAAAA\nAXQAFW1pbmVjcmFmdDpjdXN0b21fbmFtZXQAfHtleHRyYTpbe2JvbGQ6MWIsY29sb3I6ImJsdWUi\nLGl0YWxpYzowYixvYmZ1c2NhdGVkOjBiLHN0cmlrZXRocm91Z2g6MGIsdGV4dDoiRnJhZ21lbnRv\nIGRlIGFtYXRpc3RhIix1bmRlcmxpbmVkOjBifV0sdGV4dDoiIn14AHEAfgAU\n": 5
+    },
+    "metaRequirement": "MATERIAL",
+    "block": "CRAFTING_TABLE",
+    "timeToCraft": 50,
+    "destroyStation": false,
+    "modifiers": [],
+    "result": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGph\ndmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAk\nU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2\nYWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09\ndAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9u\ndXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcu\nSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAA\neHAAABOfdAAWbWluZWNyYWZ0Ondvb2Rlbl9zd29yZHNxAH4AEAAAAAFzcgAXamF2YS51dGlsLkxp\nbmtlZEhhc2hNYXA0wE5cEGzA+wIAAVoAC2FjY2Vzc09yZGVyeHIAEWphdmEudXRpbC5IYXNoTWFw\nBQfawcMWYNEDAAJGAApsb2FkRmFjdG9ySQAJdGhyZXNob2xkeHA/QAAAAAAADHcIAAAAEAAAAAJ0\nAA5taW5lY3JhZnQ6bG9yZXQAhVt7ZXh0cmE6W3tib2xkOjBiLGNvbG9yOiJncmF5IixpdGFsaWM6\nMGIsb2JmdXNjYXRlZDowYixzdHJpa2V0aHJvdWdoOjBiLHRleHQ6IkknbSBqdXN0IGEgcGxhY2Vo\nb2xkZXIgaXRlbSEiLHVuZGVybGluZWQ6MGJ9XSx0ZXh0OiIifV10ABVtaW5lY3JhZnQ6Y3VzdG9t\nX25hbWV0AD57ZXh0cmE6W3tjb2xvcjoid2hpdGUiLGl0YWxpYzowYix0ZXh0OiJSZXBsYWNlIG1l\nISJ9XSx0ZXh0OiIifXgAcQB+ABQ=\n",
+    "tinkerInput": {
+      "exactIngredient": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGph\ndmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAk\nU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2\nYWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09\ndAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9u\ndXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcu\nSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAA\neHAAABOfdAAUbWluZWNyYWZ0Omlyb25fc3dvcmRzcQB+ABAAAAABc3IAF2phdmEudXRpbC5MaW5r\nZWRIYXNoTWFwNMBOXBBswPsCAAFaAAthY2Nlc3NPcmRlcnhyABFqYXZhLnV0aWwuSGFzaE1hcAUH\n2sHDFmDRAwACRgAKbG9hZEZhY3RvckkACXRocmVzaG9sZHhwP0AAAAAAAAx3CAAAABAAAAACdAAO\nbWluZWNyYWZ0OmxvcmV0AM9be2V4dHJhOlt7Ym9sZDowYixjb2xvcjoiZ3JheSIsaXRhbGljOjBi\nLG9iZnVzY2F0ZWQ6MGIsc3RyaWtldGhyb3VnaDowYix0ZXh0OiJJJ20ganVzdCBhIHBsYWNlaG9s\nZGVyICIsdW5kZXJsaW5lZDowYn0se2NvbG9yOiJ5ZWxsb3ciLGl0YWxpYzowYix0ZXh0OiJpbnB1\ndCJ9LHtjb2xvcjoiZ3JheSIsaXRhbGljOjBiLHRleHQ6IiBpdGVtISJ9XSx0ZXh0OiIifV10ABVt\naW5lY3JhZnQ6Y3VzdG9tX25hbWV0AD57ZXh0cmE6W3tjb2xvcjoid2hpdGUiLGl0YWxpYzowYix0\nZXh0OiJSZXBsYWNlIG1lISJ9XSx0ZXh0OiIifXgAcQB+ABQ=\n",
+      "option": {
+        "CHOICE": "me.athlaeos.valhallammo.crafting.ingredientconfiguration.implementations.MaterialChoice",
+        "DATA": {
+          "key": {
+            "namespace": "valhallammo",
+            "key": "recipe_option_id"
+          }
+        }
+      }
+    },
+    "tinker": false,
+    "requiresValhallaTools": false,
+    "validations": [],
+    "toolRequirement": {
+      "toolRequirementType": "NOT_REQUIRED",
+      "requiredToolID": -1
+    },
+    "consecutiveCrafts": 16,
+    "unlockedForEveryone": false
+  }
+]

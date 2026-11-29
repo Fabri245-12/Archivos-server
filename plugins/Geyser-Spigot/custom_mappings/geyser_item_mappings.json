@@ -1,0 +1,1352 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:iron_ingot": [
+      {
+        "bedrock_identifier": "geyser_mc:item/materials/hot_iron_ingot",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_materials_hot_iron_ingot_icon"
+          }
+        },
+        "custom_model_data": 9827320,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:light_blue_dye": [
+      {
+        "bedrock_identifier": "geyser_mc:item/materials/diamond_shard",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_materials_diamond_shard"
+          }
+        },
+        "custom_model_data": 8892301,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:golden_apple": [
+      {
+        "bedrock_identifier": "geyser_mc:item/foods/jewelled_apple",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_foods_jewelled_apple_icon"
+          }
+        },
+        "custom_model_data": 1998270,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:diamond": [
+      {
+        "bedrock_identifier": "geyser_mc:item/materials/unstable_diamond",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_materials_unstable_diamond_icon"
+          }
+        },
+        "custom_model_data": 9827320,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:gold_ingot": [
+      {
+        "bedrock_identifier": "geyser_mc:item/materials/hot_gold_ingot",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_materials_hot_gold_ingot_icon"
+          }
+        },
+        "custom_model_data": 9827320,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:leather": [
+      {
+        "bedrock_identifier": "geyser_mc:item/materials/choral_leather",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_materials_choral_leather"
+          }
+        },
+        "custom_model_data": 8892630,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:netherite_ingot": [
+      {
+        "bedrock_identifier": "geyser_mc:item/materials/hot_netherite_ingot",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_materials_hot_netherite_ingot_icon"
+          }
+        },
+        "custom_model_data": 9827320,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:lime_dye": [
+      {
+        "bedrock_identifier": "geyser_mc:item/gui/button_newrecipe",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_gui_button_newrecipe"
+          }
+        },
+        "custom_model_data": 1829130,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:golden_sword": [
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/golden_dagger",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_golden_dagger_icon"
+          }
+        },
+        "custom_model_data": 1981820,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/golden_greataxe",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_golden_greataxe_icon"
+          }
+        },
+        "custom_model_data": 1981827,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/golden_mace",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_golden_mace_icon"
+          }
+        },
+        "custom_model_data": 1981821,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/golden_rapier",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_golden_rapier_icon"
+          }
+        },
+        "custom_model_data": 1981822,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/golden_spear",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_golden_spear_icon"
+          }
+        },
+        "custom_model_data": 1981826,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/golden_warhammer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_golden_warhammer_icon"
+          }
+        },
+        "custom_model_data": 1981825,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:iron_sword": [
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/iron_dagger",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_iron_dagger_icon"
+          }
+        },
+        "custom_model_data": 1981820,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/iron_greataxe",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_iron_greataxe_icon"
+          }
+        },
+        "custom_model_data": 1981827,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/iron_mace",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_iron_mace_icon"
+          }
+        },
+        "custom_model_data": 1981821,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/iron_rapier",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_iron_rapier_icon"
+          }
+        },
+        "custom_model_data": 1981822,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/iron_spear",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_iron_spear_icon"
+          }
+        },
+        "custom_model_data": 1981826,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/iron_warhammer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_iron_warhammer_icon"
+          }
+        },
+        "custom_model_data": 1981825,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:stone_sword": [
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/stone_dagger",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_stone_dagger_icon"
+          }
+        },
+        "custom_model_data": 1981820,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/stone_greataxe",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_stone_greataxe_icon"
+          }
+        },
+        "custom_model_data": 1981827,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/stone_mace",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_stone_mace_icon"
+          }
+        },
+        "custom_model_data": 1981821,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/stone_rapier",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_stone_rapier_icon"
+          }
+        },
+        "custom_model_data": 1981822,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/stone_spear",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_stone_spear_icon"
+          }
+        },
+        "custom_model_data": 1981826,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/stone_warhammer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_stone_warhammer_icon"
+          }
+        },
+        "custom_model_data": 1981825,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:copper_sword": [
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/copper_dagger",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_copper_dagger_icon"
+          }
+        },
+        "custom_model_data": 1981820,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/copper_greataxe",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_copper_greataxe_icon"
+          }
+        },
+        "custom_model_data": 1981827,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/copper_mace",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_copper_mace_icon"
+          }
+        },
+        "custom_model_data": 1981821,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/copper_rapier",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_copper_rapier_icon"
+          }
+        },
+        "custom_model_data": 1981822,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/copper_spear",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_copper_spear_icon"
+          }
+        },
+        "custom_model_data": 1981826,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/copper_warhammer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_copper_warhammer_icon"
+          }
+        },
+        "custom_model_data": 1981825,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:wooden_sword": [
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/wooden_dagger",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_wooden_dagger_icon"
+          }
+        },
+        "custom_model_data": 1981820,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/wooden_greataxe",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_wooden_greataxe_icon"
+          }
+        },
+        "custom_model_data": 1981827,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/wooden_mace",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_wooden_mace_icon"
+          }
+        },
+        "custom_model_data": 1981821,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/wooden_rapier",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_wooden_rapier_icon"
+          }
+        },
+        "custom_model_data": 1981822,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/wooden_spear",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_wooden_spear_icon"
+          }
+        },
+        "custom_model_data": 1981826,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/wooden_warhammer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_wooden_warhammer_icon"
+          }
+        },
+        "custom_model_data": 1981825,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:diamond_sword": [
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/diamond_dagger",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_diamond_dagger_icon"
+          }
+        },
+        "custom_model_data": 1981820,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/diamond_greataxe",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_diamond_greataxe_icon"
+          }
+        },
+        "custom_model_data": 1981827,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/diamond_mace",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_diamond_mace_icon"
+          }
+        },
+        "custom_model_data": 1981821,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/diamond_rapier",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_diamond_rapier_icon"
+          }
+        },
+        "custom_model_data": 1981822,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/diamond_spear",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_diamond_spear_icon"
+          }
+        },
+        "custom_model_data": 1981826,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/weapons/diamond_warhammer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_weapons_diamond_warhammer_icon"
+          }
+        },
+        "custom_model_data": 1981825,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:netherite_boots": [
+      {
+        "bedrock_identifier": "geyser_mc:item/amethyst_boots",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_amethyst_boots"
+          },
+          "protection_value": 6,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "minecraft:amethyst"
+          }
+        },
+        "custom_model_data": 3004,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/dragon_boots",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_dragon_boots"
+          },
+          "protection_value": 9,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "minecraft:dragon"
+          }
+        },
+        "custom_model_data": 4004,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/emerald_boots",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_emerald_boots"
+          },
+          "protection_value": 7,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "minecraft:emerald"
+          }
+        },
+        "custom_model_data": 1004,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/warden_boots",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_warden_boots"
+          },
+          "protection_value": 3,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "minecraft:warden"
+          }
+        },
+        "custom_model_data": 2004,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:netherite_helmet": [
+      {
+        "bedrock_identifier": "geyser_mc:item/amethyst_helmet",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_amethyst_helmet"
+          },
+          "protection_value": 4,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "minecraft:amethyst"
+          }
+        },
+        "custom_model_data": 3001,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/dragon_helmet",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_dragon_helmet"
+          },
+          "protection_value": 8,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "minecraft:dragon"
+          }
+        },
+        "custom_model_data": 4001,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/emerald_helmet",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_emerald_helmet"
+          },
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "minecraft:emerald"
+          }
+        },
+        "custom_model_data": 1001,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/warden_helmet",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_warden_helmet"
+          },
+          "protection_value": 3,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "minecraft:warden"
+          }
+        },
+        "custom_model_data": 2001,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:netherite_chestplate": [
+      {
+        "bedrock_identifier": "geyser_mc:item/amethyst_chestplate",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_amethyst_chestplate"
+          },
+          "protection_value": 11,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "minecraft:amethyst"
+          }
+        },
+        "custom_model_data": 3002,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/dragon_chestplate",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_dragon_chestplate"
+          },
+          "protection_value": 11,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "minecraft:dragon"
+          }
+        },
+        "custom_model_data": 4002,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/emerald_chestplate",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_emerald_chestplate"
+          },
+          "protection_value": 12,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "minecraft:emerald"
+          }
+        },
+        "custom_model_data": 1002,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/warden_chestplate",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_warden_chestplate"
+          },
+          "protection_value": 8,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "minecraft:warden"
+          }
+        },
+        "custom_model_data": 2002,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:netherite_leggings": [
+      {
+        "bedrock_identifier": "geyser_mc:item/amethyst_leggings",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_amethyst_leggings"
+          },
+          "protection_value": 9,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "minecraft:amethyst"
+          }
+        },
+        "custom_model_data": 3003,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/dragon_leggings",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_dragon_leggings"
+          },
+          "protection_value": 12,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "minecraft:dragon"
+          }
+        },
+        "custom_model_data": 4003,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/emerald_leggings",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_emerald_leggings"
+          },
+          "protection_value": 9,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "minecraft:emerald"
+          }
+        },
+        "custom_model_data": 1003,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/warden_leggings",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_warden_leggings"
+          },
+          "protection_value": 6,
+          "tags": [
+            "minecraft:is_armor",
+            "minecraft:trimmable_armors"
+          ]
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "minecraft:warden"
+          }
+        },
+        "custom_model_data": 2003,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:arrow": [
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_copper",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_copper"
+          }
+        },
+        "custom_model_data": 8778216,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_diamond",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_diamond"
+          }
+        },
+        "custom_model_data": 8778224,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_ender",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_ender"
+          }
+        },
+        "custom_model_data": 8778226,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_flint",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_flint"
+          }
+        },
+        "custom_model_data": 8778212,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_gold",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_gold"
+          }
+        },
+        "custom_model_data": 8778218,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_iron",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_iron"
+          }
+        },
+        "custom_model_data": 8778220,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_netherite",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_netherite"
+          }
+        },
+        "custom_model_data": 8778228,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_stone",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_stone"
+          }
+        },
+        "custom_model_data": 8778214,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_unholy",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_unholy"
+          }
+        },
+        "custom_model_data": 8778232,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/arrows/arrow_wood",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_arrows_arrow_wood"
+          }
+        },
+        "custom_model_data": 8778210,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/gui/button_nextpage",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_gui_button_nextpage"
+          }
+        },
+        "custom_model_data": 1829130,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/gui/button_prevpage",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_gui_button_prevpage"
+          }
+        },
+        "custom_model_data": 1829131,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:enchanted_book": [
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_armored_bracer",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_armband_armored_bracer"
+          }
+        },
+        "custom_model_data": 7781510,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_bandaid",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_armband_bandaid"
+          }
+        },
+        "custom_model_data": 7781508,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_bezoar",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_armband_bezoar"
+          }
+        },
+        "custom_model_data": 7781500,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_deathbringer",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_armband_deathbringer_icon"
+          }
+        },
+        "custom_model_data": 7781505,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_force",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_armband_force"
+          }
+        },
+        "custom_model_data": 7781502,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_juggernaut",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_armband_juggernaut_icon"
+          }
+        },
+        "custom_model_data": 7781511,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_precision",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_armband_precision"
+          }
+        },
+        "custom_model_data": 7781504,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_purity",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_armband_purity_icon"
+          }
+        },
+        "custom_model_data": 7781501,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_rebirth",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_armband_rebirth_icon"
+          }
+        },
+        "custom_model_data": 7781507,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_regeneration",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_armband_regeneration"
+          }
+        },
+        "custom_model_data": 7781506,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_titans_glove",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_armband_titans_glove_icon"
+          }
+        },
+        "custom_model_data": 7781503,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_armband_transfusion",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_armband_transfusion_icon"
+          }
+        },
+        "custom_model_data": 7781509,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_adrenaline",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_adrenaline"
+          }
+        },
+        "custom_model_data": 7781528,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_artemis",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_necklace_artemis_icon"
+          }
+        },
+        "custom_model_data": 7781523,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_avenger",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_avenger"
+          }
+        },
+        "custom_model_data": 7781526,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_cross",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_cross"
+          }
+        },
+        "custom_model_data": 7781520,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_divine_blessing",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_necklace_divine_blessing_icon"
+          }
+        },
+        "custom_model_data": 7781521,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_erinle",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_necklace_erinle_icon"
+          }
+        },
+        "custom_model_data": 7781531,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_furyforged",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_furyforged"
+          }
+        },
+        "custom_model_data": 7781525,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_hermes",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_necklace_hermes_icon"
+          }
+        },
+        "custom_model_data": 7781529,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_kratos",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_kratos"
+          }
+        },
+        "custom_model_data": 7781527,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_magic_quiver",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_magic_quiver"
+          }
+        },
+        "custom_model_data": 7781522,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_mania",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_mania"
+          }
+        },
+        "custom_model_data": 7781524,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_necklace_vigor",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_necklace_vigor"
+          }
+        },
+        "custom_model_data": 7781530,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_athena",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_ring_athena_icon"
+          }
+        },
+        "custom_model_data": 7781541,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_deflection",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_ring_deflection"
+          }
+        },
+        "custom_model_data": 7781540,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_gungnir",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_ring_gungnir_icon"
+          }
+        },
+        "custom_model_data": 7781547,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_magnus",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_ring_magnus_icon"
+          }
+        },
+        "custom_model_data": 7781551,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_narya",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_ring_narya_icon"
+          }
+        },
+        "custom_model_data": 7781543,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_obsidian",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_ring_obsidian"
+          }
+        },
+        "custom_model_data": 7781542,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_paladins_bane",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_ring_paladins_bane_icon"
+          }
+        },
+        "custom_model_data": 7781549,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_primordial",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_trinkets_trinket_ring_primordial_icon"
+          }
+        },
+        "custom_model_data": 7781545,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_protection",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_ring_protection"
+          }
+        },
+        "custom_model_data": 7781544,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_reach",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_ring_reach"
+          }
+        },
+        "custom_model_data": 7781546,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_shattering",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_ring_shattering"
+          }
+        },
+        "custom_model_data": 7781548,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/trinkets/trinket_ring_warding",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_trinkets_trinket_ring_warding"
+          }
+        },
+        "custom_model_data": 7781550,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:snowball": [
+      {
+        "bedrock_identifier": "geyser_mc:item/misc/antiheal_vial",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_misc_antiheal_vial"
+          }
+        },
+        "custom_model_data": 9928311,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/misc/empty_vial",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_misc_empty_vial"
+          }
+        },
+        "custom_model_data": 9928310,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/misc/holy_water_vial",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_misc_holy_water_vial"
+          }
+        },
+        "custom_model_data": 9928314,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/misc/hurt_vial",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_misc_hurt_vial"
+          }
+        },
+        "custom_model_data": 9928313,
+        "type": "legacy"
+      },
+      {
+        "bedrock_identifier": "geyser_mc:item/misc/poison_vial",
+        "bedrock_options": {
+          "icons": {
+            "default": "minecraft.item_misc_poison_vial"
+          }
+        },
+        "custom_model_data": 9928312,
+        "type": "legacy"
+      }
+    ]
+  }
+}

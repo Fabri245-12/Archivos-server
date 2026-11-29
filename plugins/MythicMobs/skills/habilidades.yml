@@ -1,0 +1,8 @@
+# Habilidades reutilizables de MundoRPG.
+# Pulso del Avatar: aviso visual/sonoro y daño en un radio corto.
+PulsoDelEco:
+  Skills:
+  - message{m="&5El Avatar del Eco libera una onda de resonancia."} @PlayersInRadius{r=8}
+  - effect:sound{s=entity.warden.sonic_boom;v=0.8;p=0.8} @PlayersInRadius{r=8}
+  - damage{amount=5} @PlayersInRadius{r=4}
+  - potion{type=SLOW;duration=40;level=0} @PlayersInRadius{r=4}

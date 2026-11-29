@@ -1,0 +1,87 @@
+
+menu_title: '&8[ &2Menú Principal RPG &8]'
+open_command: menu
+size: 27
+
+items:
+  'valhalla_tree':
+    material: DIAMOND_SWORD
+    slot: 11
+    display_name: '&a&lÁrbol de Habilidades'
+    lore:
+      - '&7Abre el menú interactivo para gastar'
+      - '&7puntos y mejorar tus habilidades.'
+      - ''
+      - '&e▶ Clic para abrir'
+    left_click_commands:
+      - '[player] skills'
+    right_click_commands:
+      - '[player] skills'
+
+  'backpack':
+    material: CHEST
+    slot: 15
+    display_name: '&6&lMochila Personal'
+    lore:
+      - '&7Accede a tu almacenamiento extra.'
+      - ''
+      - '&e▶ Clic para abrir'
+    left_click_commands:
+      - '[player] backpack'
+    right_click_commands:
+      - '[player] backpack'
+
+  
+  'race':
+    material: AMETHYST_SHARD
+    slot: 4
+    display_name: '&d&lRaza'
+    lore:
+      - '&7Tu raza actual:'
+      - '&f%valhallaraces_racename%'
+      - ''
+      - '&7Volver a elegir tu raza.'
+      - ''
+      - '&e▶ Clic para elegir'
+    left_click_commands:
+      - '[close]'
+      - '[console] races reset race %player_name%<delay=5>'
+    right_click_commands:
+      - '[close]'
+      - '[console] races reset race %player_name%<delay=5>'
+
+  'classes':
+    material: ENCHANTED_BOOK
+    slot: 13
+    display_name: '&b&lClases'
+    lore:
+      - '&7Tus especializaciones actuales:'
+      - '&fCombate: %valhallaraces_classname_1%'
+      - '&fEspecialista: %valhallaraces_classname_2%'
+      - '&fRecolección: %valhallaraces_classname_3%'
+      - ''
+      - '&7Volver a elegir tus clases.'
+      - ''
+      - '&e▶ Clic para elegir'
+    left_click_commands:
+      - '[close]'
+      - '[console] races reset class %player_name%<delay=5>'
+    right_click_commands:
+      - '[close]'
+      - '[console] races reset class %player_name%<delay=5>'
+
+  'trinkets':
+    material: GOLD_INGOT
+    slot: 22
+    display_name: '&6&lAccesorios'
+    lore:
+      - '&7Equipá anillos, collares y'
+      - '&7otros accesorios especiales.'
+      - ''
+      - '&e▶ Clic para abrir'
+    left_click_commands:
+      - '[close]'
+      - '[player] trinkets<delay=5>'
+    right_click_commands:
+      - '[close]'
+      - '[player] trinkets<delay=5>'

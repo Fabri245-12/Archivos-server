@@ -1,0 +1,23 @@
+# --{ =-=-=-=-=-=-=-=-=-= ItemJoin's Custom Item Configurations, by RockinChaos =-=-=-=-=-=-=-=-=-= }--
+# See the tutorial page for a more in-depth explanation; https://github.com/RockinChaos/ItemJoin/wiki
+# Join the discord for easy plugin support; https://discord.gg/D5FnJ7C
+
+items-Version: 8
+
+items-Delay: 2
+items-Overwrite: true
+items-Spamming: false
+items-RestrictCount: false
+
+items:
+  menu-rpg:
+    id: NETHER_STAR
+    slot: 8
+    name: '&a&lMenú RPG &7(Clic Derecho)'
+    lore:
+      - '&7Abre el panel principal.'
+    interact:
+      - 'player: menu'
+    itemflags: self-drops, death-drops, inventory-modify, CreativeBypass
+    triggers: join, respawn, world-switch
+    enabled-worlds: ALL
